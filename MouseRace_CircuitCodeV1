@@ -1,8 +1,8 @@
 // Define pins to be used by Arduino
-const int motorPinL = 3;
-const int motorPinR = 4;
-const int sensorPinL = 5;
-const int sensorPinR = 6;
+const int motorPinL = D2;
+const int motorPinR = D4;
+const int sensorPinL = A4;
+const int sensorPinR = A6;
 
 float error;
 
@@ -20,7 +20,7 @@ void setup() {
 void loop() {
   //Define values for kp and speed
   float Kp = 0.4;
-  float base_speed = 100.0;
+  float base_speed = 120.0;
 //Get sensor reading
   float L_sensor_Value = analogRead(sensorPinL);
   float R_sensor_Value = analogRead(sensorPinR);
